@@ -1,0 +1,45 @@
+# Generated with Copilot
+
+# Virtual environments
+.venv/
+venv/
+env/
+http/bin/
+http/lib/
+http/lib64/
+http/pyvenv.cfg
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local databases
+*.log
+*.sqlite3
+*.db
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.code-workspace
+
+# OS-generated files
+.DS_Store
+Thumbs.db
