@@ -8,6 +8,8 @@ Hamcrest Version: 1.3
 
 # Diagram
 
+This lab uses a hybrid class to implement two interfaces.
+
 ![alt text](image.png)
 
 Generated with Copilot
