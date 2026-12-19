@@ -2,6 +2,8 @@
 
 This lab is the previous put into and tested with Maven.
 
+(The recording is missing because the file was too large to upload.)
+
 First, enter the my-app folder:
 ```
 cd my-app
