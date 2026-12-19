@@ -1,0 +1,11 @@
+# Generated with Copilot
+
+# Java compiled files and build output
+*.class
+out/
+build/
+target/
+
+# IDE files
+.idea/
+*.iml
