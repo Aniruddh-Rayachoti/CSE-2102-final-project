@@ -1,0 +1,3 @@
+# Lab Report
+
+This lab was confusing at first but I was able to understand it. First, I made sure that Maven was installed. Then, I went to the Maven in five minutes page to learn how to create a project. I created a standard project structure. Then, I removed the main code and testing code from the project and replaced it with the code and tests from lab 2. I had to modify some of the unittest code because it was not compling properly otherwise. Overall, this lab was interesting and helped me understand how to use Maven.

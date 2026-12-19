@@ -1,0 +1,21 @@
+# Generated with Copilot
+
+# Maven build output
+/my-app/target/
+
+# Java build artifacts and logs
+*.class
+*.log
+hs_err_pid*.log
+
+# IDE/editor settings
+.idea/
+*.iml
+.vscode/
+
+# Environment and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
