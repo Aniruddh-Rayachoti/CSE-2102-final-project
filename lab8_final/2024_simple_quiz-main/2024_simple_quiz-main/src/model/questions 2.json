@@ -1,0 +1,17 @@
+
+[{
+    "id":1,
+    "question": "Where is the main Uconn campus?",
+    "answers": [{ "answer":"Stamford", "isCorrect":false }, { "answer": "Storrs", "isCorrect":true }, { "answer": "Hartford", "isCorrect":false } ]
+  },
+  {
+    "id":2,
+    "question": "What is the square root of 64?",
+    "answers": [{ "answer": "4", "isCorrect":false }, { "answer": "8", "isCorrect":true }, { "answer":"16", "isCorrect":false }]
+  },
+  {
+    "id":3,
+    "question": "What type of number is 100?",
+    "answers": [{ "answer": "prime", "isCorrect":false }, { "answer": "composite", "isCorrect":true }, { "answer":"neither", "isCorrect":false }, { "answer":"both", "isCorrect":false }]
+  }
+]
