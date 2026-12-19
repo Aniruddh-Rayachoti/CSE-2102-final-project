@@ -1,0 +1,1 @@
+This lab was confusing at first. I did not fully understand how to set up the two terminals that were needed. However, I was able to implement them successfully over time. I used AI (copilot) to help with the formatting for some of the commands. I also used it to give me a reference for how to write the unit tests.
